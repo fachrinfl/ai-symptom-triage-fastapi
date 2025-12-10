@@ -1,0 +1,2 @@
+# AI Symptom Triage Backend
+
